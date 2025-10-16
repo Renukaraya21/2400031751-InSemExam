@@ -1,0 +1,46 @@
+.student-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+.student-card {
+  display: flex;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  max-width: 600px;
+  transition: all 0.3s ease;
+}
+
+.student-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+
+.student-details p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+/* Desktop layout (horizontal) */
+.desktop .student-card {
+  flex-direction: row;
+}
+
+/* Mobile layout (vertical) */
+.mobile .student-card {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.mobile .student-image {
+  margin-right: 0;
+  margin-bottom: 10px;
+}
